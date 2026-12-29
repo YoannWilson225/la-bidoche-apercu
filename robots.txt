@@ -1,0 +1,4 @@
+# Cet aperçu est fait pour être envoyé à des personnes précises,
+# pas pour être trouvé dans un moteur de recherche.
+User-agent: *
+Disallow: /
