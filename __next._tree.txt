@@ -1,4 +1,4 @@
-:HL["/la-bidoche-apercu/ressources/static/chunks/1-d8m5fqnk3xx.css","style"]
+:HL["/la-bidoche-apercu/ressources/static/chunks/14m7fqp9lwu7d.css","style"]
 :HL["/la-bidoche-apercu/ressources/static/media/660acf689794c992-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"D1Oa1dpP-ff90rZ2xZLGk","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"Sz16L7Tt8FGxMYBC34ApL","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
