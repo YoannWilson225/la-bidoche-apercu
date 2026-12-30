@@ -1,5 +1,5 @@
-:HL["/la-bidoche-apercu/ressources/static/chunks/2jx1t-iwlz9qj.css","style"]
+:HL["/la-bidoche-apercu/ressources/static/chunks/1-d8m5fqnk3xx.css","style"]
 :HL["/la-bidoche-apercu/ressources/static/media/660acf689794c992-s.p.2_mbdogr7ni8i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"gardes","h":64,"c":"$Q2"}]]
-0:{"b":"AssxDBAWiyAVXk7XE9nDI","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"STim2hoJJcbn_lx4VUHdx","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
